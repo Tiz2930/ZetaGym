@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;600;700;800&display=swap');
+
+:root {
+  --red: #f32335;
+  --dark: #090b0d;
+  --panel: #111417;
+  --white: #f7f7f7;
+  --muted: #c5c8cc;
+  --green: #16c765;
+
+  --font-sans: 'Inter', Arial, sans-serif;
+  --font-display: 'Barlow Condensed', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--dark);
+  color: var(--white);
+  font-family: var(--font-sans);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

@@ -1,0 +1,115 @@
+.contact-band {
+    background-color: var(--panel);
+    border-top: 1px solid #282b2f;
+    border-bottom: 1px solid #282b2f;
+    padding: 32px clamp(20px, 7vw, 100px);
+}
+
+.contact-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.contact-copy {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.whatsapp-symbol {
+    width: 52px;
+    height: 52px;
+    border: 3px solid var(--green);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--green);
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+.contact-inner .eyebrow {
+    color: var(--red);
+    margin: 0 0 3px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.contact-inner h2 {
+    font-family: var(--font-display);
+    font-size: 27px;
+    text-transform: uppercase;
+    margin: 0 0 4px;
+}
+
+.contact-inner p:not(.eyebrow) {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button-green,
+.button-outline-red {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 22px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+    transition: transform 0.2s ease, filter 0.2s ease, background-color 0.2s ease;
+}
+
+.button-green {
+    background-color: var(--green);
+    color: var(--white);
+}
+
+.button-outline-red {
+    background-color: transparent;
+    color: var(--white);
+    border: 2px solid var(--red);
+}
+
+.button-green:hover,
+.button-outline-red:hover {
+    transform: translateY(-2px);
+}
+
+.button-green:hover {
+    filter: brightness(1.08);
+}
+
+.button-outline-red:hover {
+    background-color: var(--red);
+}
+
+@media (max-width: 768px) {
+    .contact-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .button-green,
+    .button-outline-red {
+        width: 100%;
+    }
+}

@@ -1,0 +1,113 @@
+.faq-section {
+    background-color: var(--dark);
+    color: var(--white);
+    padding: clamp(40px, 5vw, 64px) clamp(20px, 7vw, 100px);
+}
+
+.faq-inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.faq-section .section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 0 0 28px;
+}
+
+.faq-section .section-heading span {
+    height: 2px;
+    width: 42px;
+    background-color: var(--red);
+}
+
+.faq-section .section-heading h2 {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin: 0;
+    font-weight: 800;
+    text-align: center;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    background-color: var(--panel);
+    border: 1px solid rgba(247, 247, 247, 0.12);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.faq-item.open {
+    border-color: var(--red);
+}
+
+.faq-question {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    color: var(--white);
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    text-align: left;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-size: clamp(19px, 2.2vw, 22px);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.faq-question i {
+    color: var(--red);
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.faq-answer {
+    padding: 0 20px 18px;
+    border-top: 1px solid rgba(247, 247, 247, 0.08);
+}
+
+.faq-answer p {
+    margin: 14px 0 0;
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--muted);
+}
+
+@media (max-width: 768px) {
+    .faq-section .section-heading {
+        gap: 12px;
+    }
+
+    .faq-section .section-heading span {
+        width: 24px;
+    }
+
+    .faq-section .section-heading h2 {
+        letter-spacing: 3px;
+        font-size: 12px;
+    }
+
+    .faq-question {
+        padding: 15px 16px;
+    }
+
+    .faq-answer {
+        padding: 0 16px 15px;
+    }
+}
