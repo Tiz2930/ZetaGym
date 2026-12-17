@@ -6,7 +6,7 @@
     display: flex;
     align-items: center;
     background-color: var(--panel);
-    background-image: url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85");
+    background-image: url(/src/assets/Fondo.jpeg);
     background-position: center 52%;
     background-size: cover;
     background-repeat: no-repeat;

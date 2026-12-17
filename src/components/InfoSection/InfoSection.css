@@ -97,7 +97,7 @@
     min-height: 294px;
     background:
         linear-gradient(90deg, rgba(9, 11, 13, 0.2), rgba(9, 11, 13, 0.2)),
-        url("https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1000&q=85") center / cover;
+        url(/src/assets/Fondo2.jpeg) center / cover;
     display: flex;
     align-items: flex-end;
     justify-content: flex-end;
